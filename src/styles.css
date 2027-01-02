@@ -39,7 +39,7 @@ h1 { font-size: 40px; letter-spacing: -2px; }
 h2, .actions header span { font: 13px monospace; text-transform: uppercase; }
 .primary { --sheol-blue: var(--sheol-white); filter: invert(1); }
 .primary strong { font-size: 17px; }
-.primary span { font-size: 21px; }
+.primary svg { flex-shrink: 0; }
 .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .messages {
   min-height: 36px;

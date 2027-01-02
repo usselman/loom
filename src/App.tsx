@@ -476,7 +476,10 @@ export default function App() {
           <div className="primary">
             <Button type="submit" size="lg" disabled={openai && (busy || !ready)}>
               <strong>Generate quilt</strong>
-              <span aria-hidden="true">↗</span>
+              <svg width="21" height="21" viewBox="0 0 20 20" fill="none"
+                stroke="currentColor" strokeWidth="1.5" aria-hidden="true" focusable="false">
+                <path d="M5 15L15 5M5 5H15V15" />
+              </svg>
             </Button>
           </div>
           {pendingPanels && !busy && (
